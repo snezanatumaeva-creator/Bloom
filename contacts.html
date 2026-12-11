@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Контакты — Bloom
+  </title>
+  <link href="css/style.min.css" rel="stylesheet"/>
+  <meta content="Контакты Bloom и учебная форма заказа букета." name="description"/>
+  <link href="img/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <noscript>
+   <style>
+    @media(max-width:767px){.header .nav{position:static;visibility:visible;opacity:1;transform:none;width:auto}.header__inner{flex-wrap:wrap}.burger{display:none}}
+   </style>
+  </noscript>
+  <meta content="Контакты — Bloom" property="og:title"/>
+  <meta content="Bloom — учебный сайт цветочного магазина" property="og:description"/>
+  <meta content="img/og-image.jpg" property="og:image"/>
+  <meta content="website" property="og:type"/>
+ </head>
+ <body>
+  <header class="header">
+   <div class="container header__inner">
+    <a class="logo" href="index.html">
+     <img alt="Bloom" height="40" src="img/logo.svg" width="145"/>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav class="nav" id="nav">
+     <ul class="nav__list">
+      <li>
+       <a class="nav__link" href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="services.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="prices.html">
+        Цены
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="promo.html">
+        Акции
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="nav__link nav__link--active" href="contacts.html">
+        Контакты
+       </a>
+      </li>
+      <li class="nav-call">
+       <a class="nav__link" href="tel:+77000000000">
+        Позвонить
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="page">
+   <div class="container">
+    <h1>
+     Контакты
+    </h1>
+    <div class="contact-grid">
+     <section class="contact-info">
+      <h2>
+       Bloom
+      </h2>
+      <p>
+       Караганда, Казахстан (учебный проект)
+      </p>
+      <p>
+       Ежедневно 9:00–20:00
+      </p>
+      <p>
+       +7 (700) 000-00-00 (пример)
+      </p>
+     </section>
+     <section class="contact-form">
+      <h2>
+       Заказать букет
+      </h2>
+      <form class="order-form" id="order-form" novalidate="">
+       <label>
+        Имя
+        <input autocomplete="name" minlength="2" name="name" required=""/>
+        <span class="form-error">
+         Введите имя
+        </span>
+       </label>
+       <label>
+        Телефон
+        <input autocomplete="tel" name="phone" pattern="[+][7][0-9 ()-]{10,17}" required="" type="tel"/>
+        <span class="form-error">
+         Введите телефон в формате +7...
+        </span>
+       </label>
+       <label>
+        E-mail
+        <input autocomplete="email" name="email" required="" type="email"/>
+        <span class="form-error">
+         Введите корректный e-mail
+        </span>
+       </label>
+       <div class="form-row">
+        <label>
+         Дата
+         <input name="date" required="" type="date"/>
+         <span class="form-error">
+          Выберите дату
+         </span>
+        </label>
+        <label>
+         Время
+         <input name="time" required="" type="time"/>
+         <span class="form-error">
+          Выберите время
+         </span>
+        </label>
+       </div>
+       <label>
+        Букет
+        <select name="bouquet">
+         <option>
+          Розы
+         </option>
+         <option>
+          Тюльпаны
+         </option>
+         <option>
+          Пионы
+         </option>
+         <option>
+          Микс
+         </option>
+        </select>
+       </label>
+       <label>
+        Пожелания
+        <textarea maxlength="300" name="comment" rows="4"></textarea>
+        <small id="counter">
+         0 / 300
+        </small>
+       </label>
+       <label class="check">
+        <input required="" type="checkbox"/>
+        Согласна/согласен на обработку данных (демо)
+       </label>
+       <button class="btn" type="submit">
+        Отправить заявку
+       </button>
+       <p id="form-status" role="status">
+       </p>
+       <noscript>
+        Для демонстрации отправки включите JavaScript.
+       </noscript>
+      </form>
+     </section>
+     <section class="contact-map">
+      <h2>
+       Мы в Караганде
+      </h2>
+      <p>
+       Карта города: точный адрес учебного магазина не задан.
+      </p>
+      <iframe allowfullscreen="" height="450" loading="lazy" src="https://maps.google.com/maps?q=Karaganda%2C%20Kazakhstan&amp;output=embed" title="Карта Караганды" width="600">
+      </iframe>
+      <a class="btn" href="https://maps.google.com/?q=Karaganda,Kazakhstan" rel="noopener" target="_blank">
+       Открыть карту
+      </a>
+     </section>
+    </div>
+   </div>
+  </main>
+  <footer class="footer" id="contacts">
+   <div class="container footer__inner">
+    <p>
+     © 2026 Bloom
+    </p>
+    <a href="https://maps.google.com/?q=Караганда">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#pin">
+      </use>
+     </svg>
+     Караганда (учебный проект)
+    </a>
+    <a href="tel:+77000000000">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#phone">
+      </use>
+     </svg>
+     +7 (700) 000-00-00
+    </a>
+   </div>
+  </footer>
+  <button aria-label="Наверх" class="back-top" type="button">
+   ↑
+  </button>
+  <script defer="" src="js/main.js">
+  </script>
+ </body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Главная — Bloom
+  </title>
+  <link href="css/style.min.css" rel="stylesheet"/>
+  <meta content="Bloom — авторские букеты и свежие цветы в Караганде." name="description"/>
+  <link href="img/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <noscript>
+   <style>
+    @media(max-width:767px){.header .nav{position:static;visibility:visible;opacity:1;transform:none;width:auto}.header__inner{flex-wrap:wrap}.burger{display:none}}
+   </style>
+  </noscript>
+  <meta content="Главная — Bloom" property="og:title"/>
+  <meta content="Bloom — учебный сайт цветочного магазина" property="og:description"/>
+  <meta content="img/og-image.jpg" property="og:image"/>
+  <meta content="website" property="og:type"/>
+ </head>
+ <body>
+  <header class="header">
+   <div class="container header__inner">
+    <a class="logo" href="index.html">
+     <img alt="Bloom" height="40" src="img/logo.svg" width="145"/>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav class="nav" id="nav">
+     <ul class="nav__list">
+      <li>
+       <a aria-current="page" class="nav__link nav__link--active" href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="services.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="prices.html">
+        Цены
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="promo.html">
+        Акции
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="contacts.html">
+        Контакты
+       </a>
+      </li>
+      <li class="nav-call">
+       <a class="nav__link" href="tel:+77000000000">
+        Позвонить
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section class="hero">
+    <div class="container hero__inner">
+     <div class="hero__text">
+      <h1 class="hero__title">
+       Цветы, которые говорят за вас
+      </h1>
+      <p>
+       Авторские букеты для особенных моментов.
+      </p>
+      <a class="btn" href="services.html">
+       Выбрать букет
+      </a>
+     </div>
+     <picture class="hero__media">
+      <source media="(min-width: 768px)" sizes="(min-width: 1024px) 50vw, 100vw" srcset="img/flowers-480.webp 480w, img/flowers-800.webp 800w, img/flowers-1200.webp 1200w"/>
+      <img alt="Букет цветов" fetchpriority="high" height="600" src="img/flowers-square.webp" width="600"/>
+     </picture>
+    </div>
+    <svg aria-hidden="true" class="wave" preserveaspectratio="none" viewbox="0 0 1200 60">
+     <path d="M0 35Q300 0 600 35T1200 35V60H0Z" fill="#fff">
+     </path>
+    </svg>
+   </section>
+   <section class="features" id="features">
+    <div class="container">
+     <h2 class="section-title">
+      Почему выбирают нас
+     </h2>
+     <div class="features__list">
+      <article class="feature">
+       <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+        <use href="img/sprite.svg#leaf">
+        </use>
+       </svg>
+       <h3>
+        Свежие цветы
+       </h3>
+       <p>
+        Подбираем цветы каждый день.
+       </p>
+      </article>
+      <article class="feature">
+       <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+        <use href="img/sprite.svg#flower">
+        </use>
+       </svg>
+       <h3>
+        Авторские букеты
+       </h3>
+       <p>
+        Собираем композиции вручную.
+       </p>
+      </article>
+      <article class="feature">
+       <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+        <use href="img/sprite.svg#gift">
+        </use>
+       </svg>
+       <h3>
+        Бережная упаковка
+       </h3>
+       <p>
+        Упаковываем с заботой.
+       </p>
+      </article>
+      <article class="feature">
+       <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+        <use href="img/sprite.svg#truck">
+        </use>
+       </svg>
+       <h3>
+        Доставка по городу
+       </h3>
+       <p>
+        Привозим букеты по городу.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="about">
+    <div class="container about__inner">
+     <div class="about__text">
+      <h2>
+       О нас
+      </h2>
+      <p>
+       Bloom — уютный цветочный магазин, где мы собираем букеты для любого повода.
+      </p>
+      <p>
+       Мы выбираем свежие цветы и оформляем каждый заказ с заботой.
+      </p>
+     </div>
+     <img alt="Цветочная композиция" class="about__img" height="600" loading="lazy" sizes="(min-width: 1024px) 50vw, 100vw" src="img/interior-800.webp" srcset="img/interior-480.webp 480w, img/interior-800.webp 800w, img/interior-1200.webp 1200w" width="800"/>
+    </div>
+   </section>
+   <section class="container" id="prices">
+    <h2>
+     Цены
+    </h2>
+    <p>
+     Букеты от 5 000 ₸
+    </p>
+   </section>
+   <section class="container" id="promo">
+    <h2>
+     Акции
+    </h2>
+    <p>
+     Скидка 10% на первый заказ (пример).
+    </p>
+   </section>
+   <section class="container extra">
+    <h2>
+     Частые вопросы
+    </h2>
+    <details>
+     <summary>
+      Как заказать букет?
+     </summary>
+     <p>
+      Выберите композицию и заполните форму на странице контактов.
+     </p>
+    </details>
+    <details>
+     <summary>
+      Есть ли доставка?
+     </summary>
+     <p>
+      Предусмотрена доставка по городу.
+     </p>
+    </details>
+    <details>
+     <summary>
+      Как ухаживать за цветами?
+     </summary>
+     <p>
+      Меняйте воду ежедневно и подрезайте стебли.
+     </p>
+    </details>
+    <h2>
+     Отзывы (примеры)
+    </h2>
+    <div class="review-controls">
+     <button aria-label="Предыдущий отзыв" data-review="-1" type="button">
+      ←
+     </button>
+     <button aria-label="Следующий отзыв" data-review="1" type="button">
+      →
+     </button>
+    </div>
+    <div class="reviews__track" tabindex="0">
+     <article>
+      Анна — Очень нежный букет!
+     </article>
+     <article>
+      Мария — Красивое оформление.
+     </article>
+     <article>
+      Алина — Прекрасная композиция.
+     </article>
+    </div>
+    <div aria-label="Отзывы" class="review-dots">
+    </div>
+    <button class="btn" data-open-dialog="hours" type="button">
+     Часы работы
+    </button>
+    <dialog id="hours">
+     <h2>
+      Часы работы
+     </h2>
+     <p>
+      Ежедневно 9:00–20:00
+     </p>
+     <button class="btn" data-close-dialog="" type="button">
+      Закрыть
+     </button>
+    </dialog>
+    <h2>
+     Подписка на новости
+    </h2>
+    <form class="subscribe">
+     <label for="sub-email">
+      E-mail
+     </label>
+     <input autocomplete="email" id="sub-email" placeholder="name@example.com" required="" type="email"/>
+     <button class="btn">
+      Подписаться
+     </button>
+    </form>
+    <p id="subscribe-status" role="status">
+    </p>
+   </section>
+   <section class="container multimedia">
+    <h2 class="section-title">
+     Цветы Bloom
+    </h2>
+    <video controls="" height="720" id="bloom-video" playsinline="" poster="img/video-poster.webp" preload="none" width="1280">
+     <source src="media/bloom-720.mp4" type="video/mp4"/>
+     <track default="" kind="subtitles" label="Русский" src="media/bloom-ru.vtt" srclang="ru"/>
+     <track kind="subtitles" label="English" src="media/bloom-en.vtt" srclang="en"/>
+    </video>
+    <h3>
+     О нашем магазине
+    </h3>
+    <audio controls="" preload="none" src="media/bloom.mp3">
+    </audio>
+    <p>
+     Аудио: свежие цветы, авторские букеты и бережная упаковка. Выберите букет в каталоге.
+    </p>
+    <h3>
+     Видео о цветах на YouTube
+    </h3>
+    <a href="https://www.youtube.com/results?search_query=florist+bouquet+arrangement" rel="noopener" target="_blank">
+     Посмотреть подборку видео
+    </a>
+   </section>
+   <section class="container multimedia">
+    <h2 class="section-title">
+     Галерея букетов
+    </h2>
+    <div class="gallery">
+     <img alt="Букет Bloom 1" height="600" loading="lazy" src="img/menu-0.webp" width="800"/>
+     <img alt="Букет Bloom 2" height="600" loading="lazy" src="img/menu-1.webp" width="800"/>
+     <img alt="Букет Bloom 3" height="600" loading="lazy" src="img/menu-2.webp" width="800"/>
+     <img alt="Букет Bloom 4" height="600" loading="lazy" src="img/menu-3.webp" width="800"/>
+     <img alt="Букет Bloom 5" height="600" loading="lazy" src="img/menu-4.webp" width="800"/>
+     <img alt="Букет Bloom 6" height="600" loading="lazy" src="img/menu-5.webp" width="800"/>
+    </div>
+   </section>
+  </main>
+  <footer class="footer" id="contacts">
+   <div class="container footer__inner">
+    <p>
+     © 2026 Bloom
+    </p>
+    <a href="https://maps.google.com/?q=Караганда">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#pin">
+      </use>
+     </svg>
+     Караганда (учебный проект)
+    </a>
+    <a href="tel:+77000000000">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#phone">
+      </use>
+     </svg>
+     +7 (700) 000-00-00
+    </a>
+   </div>
+  </footer>
+  <button aria-label="Наверх" class="back-top" type="button">
+   ↑
+  </button>
+  <script defer="" src="js/main.js">
+  </script>
+ </body>
+</html>

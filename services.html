@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Каталог — Bloom
+  </title>
+  <link href="css/style.min.css" rel="stylesheet"/>
+  <meta content="Каталог букетов Bloom: цветочные композиции для любого повода." name="description"/>
+  <link href="img/favicon.svg" rel="icon" type="image/svg+xml"/>
+  <noscript>
+   <style>
+    @media(max-width:767px){.header .nav{position:static;visibility:visible;opacity:1;transform:none;width:auto}.header__inner{flex-wrap:wrap}.burger{display:none}}
+   </style>
+  </noscript>
+  <meta content="Каталог — Bloom" property="og:title"/>
+  <meta content="Bloom — учебный сайт цветочного магазина" property="og:description"/>
+  <meta content="img/og-image.jpg" property="og:image"/>
+  <meta content="website" property="og:type"/>
+ </head>
+ <body>
+  <header class="header">
+   <div class="container header__inner">
+    <a class="logo" href="index.html">
+     <img alt="Bloom" height="40" src="img/logo.svg" width="145"/>
+    </a>
+    <button aria-controls="nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav class="nav" id="nav">
+     <ul class="nav__list">
+      <li>
+       <a class="nav__link" href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" class="nav__link nav__link--active" href="services.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="prices.html">
+        Цены
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="promo.html">
+        Акции
+       </a>
+      </li>
+      <li>
+       <a class="nav__link" href="contacts.html">
+        Контакты
+       </a>
+      </li>
+      <li class="nav-call">
+       <a class="nav__link" href="tel:+77000000000">
+        Позвонить
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="page">
+   <div class="container">
+    <h1>
+     Каталог букетов
+    </h1>
+    <nav class="chips">
+     <a class="chip" href="#cat0">
+      <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+       <use href="img/sprite.svg#flower">
+       </use>
+      </svg>
+      Розы
+     </a>
+     <a class="chip" href="#cat1">
+      <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+       <use href="img/sprite.svg#leaf">
+       </use>
+      </svg>
+      Тюльпаны
+     </a>
+     <a class="chip" href="#cat2">
+      <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+       <use href="img/sprite.svg#flower">
+       </use>
+      </svg>
+      Пионы
+     </a>
+     <a class="chip" href="#cat3">
+      <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+       <use href="img/sprite.svg#gift">
+       </use>
+      </svg>
+      Микс
+     </a>
+    </nav>
+    <h2 class="menu-section" id="cat0">
+     Розы
+    </h2>
+    <div class="menu-grid">
+     <article class="product">
+      <span class="hit">
+       Хит
+      </span>
+      <button aria-label="Подробнее: Розовое облако" class="photo-button" data-open-dialog="product-0" type="button">
+       <img alt="Розовое облако" class="product__img" height="600" loading="lazy" src="img/menu-0.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Розовое облако
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         5,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-0">
+       <h2>
+        Розовое облако
+       </h2>
+       <img alt="Розовое облако" height="600" loading="lazy" src="img/menu-0.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Белая нежность" class="photo-button" data-open-dialog="product-1" type="button">
+       <img alt="Белая нежность" class="product__img" height="600" loading="lazy" src="img/menu-1.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Белая нежность
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         5,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-1">
+       <h2>
+        Белая нежность
+       </h2>
+       <img alt="Белая нежность" height="600" loading="lazy" src="img/menu-1.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Красные розы" class="photo-button" data-open-dialog="product-2" type="button">
+       <img alt="Красные розы" class="product__img" height="600" loading="lazy" src="img/menu-2.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Красные розы
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         6,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-2">
+       <h2>
+        Красные розы
+       </h2>
+       <img alt="Красные розы" height="600" loading="lazy" src="img/menu-2.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+    </div>
+    <h2 class="menu-section" id="cat1">
+     Тюльпаны
+    </h2>
+    <div class="menu-grid">
+     <article class="product">
+      <button aria-label="Подробнее: Весенний день" class="photo-button" data-open-dialog="product-3" type="button">
+       <img alt="Весенний день" class="product__img" height="600" loading="lazy" src="img/menu-3.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Весенний день
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         6,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-3">
+       <h2>
+        Весенний день
+       </h2>
+       <img alt="Весенний день" height="600" loading="lazy" src="img/menu-3.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Розовый рассвет" class="photo-button" data-open-dialog="product-4" type="button">
+       <img alt="Розовый рассвет" class="product__img" height="600" loading="lazy" src="img/menu-4.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Розовый рассвет
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         7,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-4">
+       <h2>
+        Розовый рассвет
+       </h2>
+       <img alt="Розовый рассвет" height="600" loading="lazy" src="img/menu-4.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Солнечный букет" class="photo-button" data-open-dialog="product-5" type="button">
+       <img alt="Солнечный букет" class="product__img" height="600" loading="lazy" src="img/menu-5.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Солнечный букет
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         7,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-5">
+       <h2>
+        Солнечный букет
+       </h2>
+       <img alt="Солнечный букет" height="600" loading="lazy" src="img/menu-5.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+    </div>
+    <h2 class="menu-section" id="cat2">
+     Пионы
+    </h2>
+    <div class="menu-grid">
+     <article class="product">
+      <span class="hit">
+       Хит
+      </span>
+      <button aria-label="Подробнее: Пудровый" class="photo-button" data-open-dialog="product-6" type="button">
+       <img alt="Пудровый" class="product__img" height="600" loading="lazy" src="img/menu-6.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Пудровый
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         8,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-6">
+       <h2>
+        Пудровый
+       </h2>
+       <img alt="Пудровый" height="600" loading="lazy" src="img/menu-6.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Мечта" class="photo-button" data-open-dialog="product-7" type="button">
+       <img alt="Мечта" class="product__img" height="600" loading="lazy" src="img/menu-7.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Мечта
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         8,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-7">
+       <h2>
+        Мечта
+       </h2>
+       <img alt="Мечта" height="600" loading="lazy" src="img/menu-7.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Романтика" class="photo-button" data-open-dialog="product-8" type="button">
+       <img alt="Романтика" class="product__img" height="600" loading="lazy" src="img/menu-8.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Романтика
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         9,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-8">
+       <h2>
+        Романтика
+       </h2>
+       <img alt="Романтика" height="600" loading="lazy" src="img/menu-8.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+    </div>
+    <h2 class="menu-section" id="cat3">
+     Микс
+    </h2>
+    <div class="menu-grid">
+     <article class="product">
+      <button aria-label="Подробнее: Bloom mini" class="photo-button" data-open-dialog="product-9" type="button">
+       <img alt="Bloom mini" class="product__img" height="600" loading="lazy" src="img/menu-9.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Bloom mini
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         9,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-9">
+       <h2>
+        Bloom mini
+       </h2>
+       <img alt="Bloom mini" height="600" loading="lazy" src="img/menu-9.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Летний сад" class="photo-button" data-open-dialog="product-10" type="button">
+       <img alt="Летний сад" class="product__img" height="600" loading="lazy" src="img/menu-10.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Летний сад
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         10,000 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-10">
+       <h2>
+        Летний сад
+       </h2>
+       <img alt="Летний сад" height="600" loading="lazy" src="img/menu-10.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+     <article class="product">
+      <button aria-label="Подробнее: Для тебя" class="photo-button" data-open-dialog="product-11" type="button">
+       <img alt="Для тебя" class="product__img" height="600" loading="lazy" src="img/menu-11.webp" width="800"/>
+      </button>
+      <div class="product__body">
+       <h3>
+        Для тебя
+       </h3>
+       <p>
+        Свежие цветы в красивой упаковке.
+       </p>
+       <div class="product__footer">
+        <span class="product__price">
+         10,500 ₸
+        </span>
+        <a class="btn" href="contacts.html">
+         Заказать
+        </a>
+       </div>
+      </div>
+      <dialog id="product-11">
+       <h2>
+        Для тебя
+       </h2>
+       <img alt="Для тебя" height="600" loading="lazy" src="img/menu-11.webp" width="800"/>
+       <p>
+        Состав: цветочная композиция, декоративная упаковка. Точный состав уточняется при заказе.
+       </p>
+       <button class="btn" data-close-dialog="" type="button">
+        Закрыть
+       </button>
+      </dialog>
+     </article>
+    </div>
+   </div>
+   <a class="mobile-cta" href="tel:+77000000000">
+    Позвонить и заказать
+   </a>
+  </main>
+  <footer class="footer" id="contacts">
+   <div class="container footer__inner">
+    <p>
+     © 2026 Bloom
+    </p>
+    <a href="https://maps.google.com/?q=Караганда">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#pin">
+      </use>
+     </svg>
+     Караганда (учебный проект)
+    </a>
+    <a href="tel:+77000000000">
+     <svg aria-hidden="true" class="ico" viewbox="0 0 24 24">
+      <use href="img/sprite.svg#phone">
+      </use>
+     </svg>
+     +7 (700) 000-00-00
+    </a>
+   </div>
+  </footer>
+  <button aria-label="Наверх" class="back-top" type="button">
+   ↑
+  </button>
+  <script defer="" src="js/main.js">
+  </script>
+ </body>
+</html>
